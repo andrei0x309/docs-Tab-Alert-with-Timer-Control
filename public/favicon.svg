@@ -1,1 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512"><path fill="#0368ee" d="M131 0h210l29-1q61-1 104 41 22 22 32 51l1 3q6 24 5 49v52l1 178q1 46-26 84l-2 2q-24 33-64 47l-2 1q-25 7-51 5h-50l-175 1q-30 1-57-9l-2-1q-13-4-25-13l-3-2a139 139 0 0 1-56-94V142q-2-27 7-53l1-2q22-53 73-77 24-10 50-10"/><path fill="#f4f8fd" d="M346 85q29 26 38 63l1 3q3 22 2 43h3q19 5 30 21l5 10q3 10 2 21v43c0 9 0 9 3 16l6 5q23 27 23 62-1 32-22 54l-3 3a89 89 0 0 1-37 23l-3 1a86 86 0 0 1-84-19H152q-28 1-49-17c-18-17-19-37-20-61V250q-2-24 14-43 11-11 27-13v-2c0-27 0-27 2-38l1-4 10-27 1-3c16-31 46-53 79-64 45-14 94-1 129 29"/><path fill="#0eaf75" d="M371 296h4q29 1 51 22a74 74 0 0 1-3 105l-2 2q-26 22-60 19c-20 0-37-12-50-26a76 76 0 0 1-17-58c2-19 14-36 28-48l11-7 2-1q17-9 36-8"/><path fill="#0268ee" d="M307 109a88 88 0 0 1 32 43c5 14 3 26 3 41H169c0-30 3-50 22-72l2-2a84 84 0 0 1 43-24q39-8 71 14"/><path fill="#1d324d" d="M268 227q15 7 19 22 2 18-10 31l-5 5 3 16 1 5 1 2 6 21c3 10 3 10 1 16q-3 3-8 2h-50l-5-1q-2-4-1-9l2-9 1-3 2-8 2-6 5-18 1-8-5-5q-11-12-8-27 2-15 13-22 16-12 35-4"/><path fill="#097b62" d="M371 296h4q29 1 51 22a74 74 0 0 1-3 105l-2 2q-26 22-60 19c-20 0-37-12-50-26a76 76 0 0 1-17-58c2-19 14-36 28-48l11-7 2-1q17-9 36-8m-48 36a64 64 0 0 0-13 48q5 23 23 38 20 13 43 11l1-1h4q22-3 36-20l6-9 1-2c8-11 7-29 6-42l-5-12-1-3q-13-21-37-28c-24-6-48 2-64 20"/><path fill="#3a6be3" d="m90 401 6 7q16 21 41 25h173v1h-28l-13 1h-18l-83 1h-27l-6 1-7-3h-2v-2h-6l-1-3-4-1-6-4-3-2-8-7v-2h-2l-3-4-2-3z"/><path fill="#1348d8" d="M266 433h30c12 0 18 2 27 10l8 4 2 1c17 8 39 11 57 5h6l1 2-18 2-1 2-9 1h-3l-7-2h-4q-5 1-9-2h-2l-12-5-1-2-6-2-6-3v-2h-3v-2c-8-5-19-3-27-3h-18l-10-1h-60v-1z"/><path fill="#5ca6fc" d="M7 90h1q0 10-3 20H3l1 2-2 16v276H1l-1-10V142q-2-27 7-52"/><path fill="#5289fa" d="M509 106q5 11 3 21v111l1 135q1 23-6 45v-14l2-8 1-7V120l-1-7z"/><path fill="#f0faf7" d="m331 360 7 6q1 5-1 9-3 6-9 5-6 0-9-6v-9q5-6 12-5"/><path fill="#1344d4" d="M456 344c6 7 5 18 5 26v4q1 7-2 16l-1 2-2 6-1 2-3 8-1 2q-2 7-8 12l-4 7-6 5h-2v2q-14 13-32 17l-2-2 3-1q35-14 51-48 11-28 5-58"/><path fill="#f3faf8" d="M356 360q5 0 9 4 2 5 1 9t-5 6q-7 2-12-2-3-4-3-9 2-4 6-7zm60 0 6 5v9q-2 5-7 6-6 0-10-4-3-4-2-10 4-7 13-6"/><path fill="#f4fbf9" d="M388 360q5 2 6 5v9q-2 5-7 6-6 0-10-4-3-4-2-10 4-7 13-6"/><path fill="#0049e4" d="M340 167h1v25H170c0-22 0-22 2-24v22h166l1-7v-3l1-3z"/><path fill="#1850df" d="M426 228q4 5 3 12v49c0 9 0 9 4 17l4 3q10 11 16 24v2l2 1v2h-2l-1-3c-8-15-8-15-19-26q-6-3-7-10z"/><path fill="#0242d1" d="M269 434h39q3 0 5 2l1 1-1 2-1-1-23-1h-12l-6-1h-70v-1z"/><path fill="#0043e6" d="M510 253h1v138l-1 9h-1l-1-8 1-1v-40l1-22z"/><path fill="#1e50ed" d="m90 401 6 7q15 20 39 25h2v1h-11v-2h-6l-1-3-4-1-6-4-3-2-8-7v-2h-2l-3-4-2-3z"/><path fill="#0443c7" d="m396 453 1 2-18 2-1 2-9 1h-3q-4 0-7-3h2l10-1h3z"/><path fill="#2d94fd" d="M7 90h1q0 10-3 20H3l1 2-1 14-2 2q-1-19 6-38"/><path fill="#12bc78" d="m353 314-6 3q-13 8-24 18l-4 5c4-11 15-19 25-24z"/><path fill="#51aefc" d="m50 29 2 1-19 20h-2v2l-2-1q9-12 21-22"/><path fill="#0858e6" d="M123 163h1v31l-9 1 2-2h4v-10l1-3z"/><path fill="#3158e8" d="m480 460 2 4-15 15-2-1 2-4 3-1 1-2 7-7z"/><path fill="#0041db" d="M340 167h1v25h-31v-1l28-1 1-7v-3l1-3z"/><path fill="#335de8" d="m431 502-15 6-2 1-6-1 5-2v-2h6v-2l4-1h3z"/><path fill="#5a7bf3" d="M511 388h1a66 66 0 0 1-3 23l-2 7v-14l3-10z"/><path fill="#309dfd" d="M112 2q-6 6-15 6h-8l10-4 2-1z"/><path fill="#154fd7" d="M456 344q6 6 5 13l-1 15h-1l-1-12-1-3v-3l-1-3z"/><path fill="#315ee6" d="M397 509h9q-13 5-27 2v-1z"/><path fill="#0655e6" d="m388 173 2 1-1 9 2 7v3h-4v-17z"/><path fill="#0e48e5" d="m113 426 15 5 9 2v1h-11v-2h-6l-1-3-4-1z"/><path fill="#1d68e7" d="M173 151h1q1 10-3 19h-1q0-9 3-19"/><path fill="#165ce4" d="M418 211q7 7 10 17h-2l-1 2-1-2-1-3-1-3-3-6z"/><path fill="#389cfd" d="M7 90h1q0 10-4 19-1-10 3-19"/><path fill="#2854e7" d="M499 430h1q1 6-3 11l-4 1q2-7 6-12"/><path fill="#5185f1" d="m92 505 11 1v2h5l3 1 5 2q-13 0-24-6"/><path fill="#043dd0" d="M460 365h1v16q0 3-3 5z"/><path fill="#3da0fd" d="M28 52v4c-3 8-3 8-6 9h-2z"/><path fill="#3259ec" d="m443 493-1 4-4 2-2 1h-5l4-1v-2h2l1-3z"/><path fill="#42a8fd" d="M89 9h-2l-2 1-1 3-6 2-3-2 5-3 3-1z"/><path fill="#44a3fd" d="m13 76 2 3-2 5-1 3-1 2H8l1-4 1-3z"/><path fill="#204ee7" d="m472 469 1 4-7 6v-4l2-1q3-1 4-5"/><path fill="#0b3dd1" d="M447 411h2l1 3-3 4-2 2-2 2v-5l1-2 2-2z"/><path fill="#2d99fc" d="m40 40 2 1-7 7-4 2v2l-2-1z"/><path fill="#0b3ce3" d="M414 506q-4 3-9 3l-3 1-5-1q9-4 17-3"/><path fill="#4a83f6" d="M10 429h2v4l3 1 1 8q-5-6-6-13"/><path fill="#1249e8" d="M90 401q4 3 6 8l2 2 1 2h-3l-3-4-2-3z"/><path fill="#509afc" d="M483 51q5 4 7 10-6 0-6-4z"/><path fill="#3a62eb" d="m486 452 2 4-5 6v-5l1-2h2z"/><path fill="#4da7fc" d="M19 65v7q-2 4-5 4z"/><path fill="#2152d6" d="m396 453 1 2c-9 1-9 1-12-1z"/><path fill="#677ff3" d="M504 418h2l-1 7-4 6 1-5v-3z"/><path fill="#0743dc" d="M505 409h2l-1 9h-2l-1 2v-4h2l-1-2z"/><path fill="#274dd8" d="m407 448-1 3-7 2-2-2 4-1 2-1z"/><path fill="#4aa0fb" d="m421 7 10 3-4 2-2-1V9l-4 1z"/><path fill="#0754e5" d="M88 502q7 0 12 3-5 2-11-1z"/><path fill="#3173ea" d="m171 158 2 4-2 8h-1z"/><path fill="#5bb5fd" d="M112 2q-2 3-5 3h-8q6-4 13-3"/><path fill="#4462f3" d="m431 502-9 3v-3z"/><path fill="#527ff6" d="M18 446h2v2l3 1 1 6z"/><path fill="#539afb" d="m501 81 4 10-4-1z"/><path fill="#3fa5fd" d="m66 18 2 1v2l-6 2-2-1z"/><path fill="#1145e7" d="m460 480 3 1-3 4h-3v-3z"/><path fill="#034cda" d="m387 188 4 2v3h-4z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg-blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D6EFD"/>
+      <stop offset="100%" stop-color="#0551C4"/>
+    </linearGradient>
+    <linearGradient id="tab-blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6EA8FE"/>
+      <stop offset="100%" stop-color="#3D8BFD"/>
+    </linearGradient>
+    <linearGradient id="card-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EEF4FC"/>
+    </linearGradient>
+    <linearGradient id="red-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF3B30"/>
+      <stop offset="100%" stop-color="#D7191C"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#002B70" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Main Blue Folder / Browser Window -->
+  <path d="M56 26 H254 C272 26 284 36 296 52 L318 80 H436 C458 80 476 98 476 120 V416 C476 438 458 456 436 456 H56 C34 456 16 438 16 416 V66 C16 44 34 26 56 26 Z" fill="url(#bg-blue)"/>
+
+  <!-- Window Control Dots -->
+  <circle cx="62" cy="84" r="17" fill="#FF453A"/>
+  <circle cx="114" cy="84" r="17" fill="#FFD60A"/>
+  <circle cx="166" cy="84" r="17" fill="#30D158"/>
+
+  <!-- Lighter Blue Folder Tab Accent -->
+  <path d="M210 144 L244 96 C250 88 260 84 270 84 H304 C314 84 324 88 330 96 L364 144 Z" fill="url(#tab-blue)"/>
+
+  <!-- Inner White Content Card -->
+  <rect x="34" y="138" width="424" height="296" rx="28" fill="url(#card-grad)"/>
+
+  <!-- Content Placeholder Bars -->
+  <rect x="60" y="182" width="264" height="32" rx="16" fill="#C4CDD8"/>
+  <rect x="60" y="242" width="144" height="32" rx="16" fill="#C4CDD8"/>
+
+  <!-- White Cutout Backing for Alarm Clock -->
+  <g fill="#F4F8FD">
+    <circle cx="352" cy="368" r="134"/>
+    <circle cx="256" cy="264" r="56"/>
+    <circle cx="448" cy="264" r="56"/>
+    <rect x="322" y="200" width="60" height="36" rx="18"/>
+    <rect x="242" y="446" width="46" height="60" rx="22" transform="rotate(35 265 476)"/>
+    <rect x="416" y="446" width="46" height="60" rx="22" transform="rotate(-35 439 476)"/>
+  </g>
+
+  <!-- Alarm Clock Legs -->
+  <rect x="254" y="454" width="24" height="48" rx="12" transform="rotate(35 266 478)" fill="url(#red-grad)"/>
+  <rect x="426" y="454" width="24" height="48" rx="12" transform="rotate(-35 438 478)" fill="url(#red-grad)"/>
+
+  <!-- Alarm Clock Top Button -->
+  <rect x="334" y="210" width="36" height="16" rx="8" fill="url(#red-grad)"/>
+  <rect x="346" y="224" width="12" height="18" fill="url(#red-grad)"/>
+
+  <!-- Alarm Clock Bells -->
+  <path d="M214 282 A46 46 0 0 1 286 226 Z" fill="url(#red-grad)"/>
+  <path d="M418 226 A46 46 0 0 1 490 282 Z" fill="url(#red-grad)"/>
+
+  <!-- Alarm Clock Ringing Sound Waves -->
+  <path d="M188 318 A168 168 0 0 0 188 424" fill="none" stroke="url(#red-grad)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M216 334 A138 138 0 0 0 216 408" fill="none" stroke="url(#red-grad)" stroke-width="18" stroke-linecap="round"/>
+
+  <path d="M516 318 A168 168 0 0 1 516 424" fill="none" stroke="url(#red-grad)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M488 334 A138 138 0 0 1 488 408" fill="none" stroke="url(#red-grad)" stroke-width="18" stroke-linecap="round"/>
+
+  <!-- Alarm Clock Outer Ring & Face -->
+  <circle cx="352" cy="370" r="114" fill="url(#red-grad)" filter="url(#soft-shadow)"/>
+  <circle cx="352" cy="370" r="88" fill="#FFFFFF"/>
+
+  <!-- Clock Hands -->
+  <path d="M352 316 V370 L388 394" fill="none" stroke="#1C2530" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,21 +1,13 @@
 ---
-title: Contact 2FA Authenticator
-description: Contact page for Clear 2FA Authenticator
-sidebar: 
-    label: Contact
-    order: 4
+title: Contact and Support
+description: Get help, report an issue, or suggest an improvement for Tab Alert with Timer Control.
+sidebar:
+  label: Contact and Support
+  order: 6
 ---
 
-## Reach Out
+## Get in touch
 
-For features suggestions, bug reports, or any other inquiries, open an issue on [GitHub](https://github.com/andrei0x309/clear-2fa-authenticator/issues).
+For help, bug reports, or feature suggestions, contact the developer through [GitHub](https://github.com/andrei0x309) or use the [contact form](https://flashsoft.eu/#section-contact).
 
-## Social Profiles
-
-- [GitHub](https://github.com/andrei0x309)
-- [Discord](https://discord.com/users/556064803203055616)
-- [X](https://x.com/andrei0x309)
-  
-## Email Contact
-
-Use the form available at [https://flashsoft.eu#section-contact](https://flashsoft.eu#section-contact) to send an email.
+When reporting a problem, include your browser, the extension version, and the steps that reproduce it. Do not include private page content.

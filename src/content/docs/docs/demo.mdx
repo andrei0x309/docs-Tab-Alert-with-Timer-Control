@@ -1,11 +1,25 @@
 ---
-title: Video Demo
-description: Video Demo for Clear 2FA Authenticator
-sidebar: 
-    label: Video Demo
-    order: 3
+title: Timer Lifecycle
+description: Understand when a tab timer starts, how an alert behaves, and what repeat mode does.
+sidebar:
+  label: Timer Lifecycle
+  order: 3
 ---
-
 import { YouTube } from '@astro-community/astro-embed-youtube';
 
+
+## Watch the demo
+
 <YouTube id="https://www.youtube.com/watch?v=A-42rHK_x8g" />
+
+## A timer follows the tab
+
+Starting a timer schedules a reminder for the current tab. The timer begins counting down only after you switch away. While it is running, the popup shows how much time remains.
+
+When the countdown reaches zero, the tab enters its alerting state: the browser notification appears, the chosen favicon blinks, and the optional sound plays. The popup shows **Waiting to return to tab** until you open that tab again.
+
+Returning to the tab stops the alert and restores the page's original favicon. If **Repeat the timer after returning to its tab** is enabled, a fresh countdown starts the next time you leave.
+
+## Example
+
+If you set a timer for 60 seconds and switch away, the extension alerts after about one minute away from that tab. If you return before the minute is up, the countdown stops. With repeat enabled, leaving the tab again starts a fresh 60-second countdown; with repeat disabled, the timer is removed when you return.

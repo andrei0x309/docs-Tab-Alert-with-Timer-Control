@@ -1,25 +1,29 @@
 ---
-title: About 2FA Authenticator
-description: About 2FA Authenticator Browser Extension
-sidebar: 
-    label: About
-    order: 1
+title: Getting Started
+description: Set your first per-tab timer and learn when the countdown and alert begin.
+sidebar:
+  label: Getting Started
+  order: 1
 ---
 
-## Purpose
+## Start a timer
 
-The purpose of this browser extension is to provide a convenient and user-friendly way to manage and protect your online accounts by implementing a two-factor authentication (2FA) system.
+1. Open the tab you want to return to.
+2. Select **Tab Alert with Timer Control** from your browser's extensions menu. Pin it to the toolbar if you want quicker access.
+3. Enter a duration in seconds (from **5** to **5,000**).
+4. Select **Start timer on this tab**.
+5. Leave the tab. The countdown starts when you switch away.
 
-## Features
+The popup lists timers for your tabs, including the remaining time or whether a tab is already alerting. Select **Remove** next to a timer to cancel it.
 
-- **Shortcut Paste**: Paste your 2FA codes using a keyboard shortcut (Ctrl + Q) for quick access.
-- **Simple Interface**: Enjoy a clean and intuitive interface that makes managing your 2FA codes effortless.
-- **Right-Click Context Menu**: Paste your 2FA codes directly from the right-click context menu for added convenience.
-- **Search**: Easily find your 2FA codes with a powerful search feature that saves you time.
-- **Dark Mode**: Switch to dark mode for a comfortable viewing experience, especially in low-light environments.
-- **Privacy**: Your 2FA codes are encrypted and stored locally, ensuring your privacy and security.
-- **Open Source**: The source code for this extension is available on GitHub, allowing you to contribute, report issues, and improve the extension.
-- **Export**: Export your 2FA codes to a JSON or as a ZIP containing all QR codes for easy backup and sharing.
-- **Import**: Import your 2FA codes from a JSON file.
-- **Add New Account**: Add a new account to the extension, by manually providing the data or by uploading a QR or by scanning the QR code on the current page/tab.
-  
+## When the timer expires
+
+The extension displays a browser notification and replaces the tab's favicon with your selected animated blinker. If sound is enabled, it plays the selected alert sound. Open the tab to stop the alert and restore its original favicon.
+
+With repeat enabled, the timer is armed again when you leave the tab after returning. Disable repeat in **Settings** to make each timer a one-time reminder.
+
+## Tips
+
+- The timer measures time away from the tab; it does not start counting while you are viewing that tab.
+- You can run timers on multiple tabs at the same time.
+- Browser-internal pages may not allow their favicons to be changed. If that happens, the popup displays a favicon warning for that timer.

@@ -1,42 +1,49 @@
 ---
-title: Clear 2FA Authenticator App Documentation
-description: This is the documentation for the Clear 2FA Authenticator App, a secure and user-friendly two-factor authentication application designed to enhance the security of your online accounts. This guide provides comprehensive instructions on how to set up, use, and troubleshoot the app effectively.
-template: splash # Remove or comment out this line to display the site sidebar on this page.
+title: Tab Alert with Timer Control
+description: Set a countdown for any browser tab and get a sound, notification, and animated favicon alert when it is time to return.
+template: splash
 hero:
-  tagline: Secure Your Accounts with Ease
+  tagline: Get a reminder when it is time to come back to a tab.
   image:
-    file: ../../assets/logo.webp
+    file: ../../assets/tab-alert-logo.png
   actions:
-    - text: Learn More
+    - text: Get started
       link: /docs
       icon: right-arrow
+    - text: Watch demo
+      link: /docs/demo
+    - text: See favicon styles
+      link: /docs/screenshots
 ---
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
+
 import ChromeWebStoreButton from "../../components/ChromeWebStoreButton.svelte";
 
 <ChromeWebStoreButton
-  href={`https://chromewebstore.google.com/detail/clear-2fa-authenticator/ilobdcimfnfnlnkjobaolnfcnanneoja`}
+  href={`https://chromewebstore.google.com/detail/tab-alert-with-timer-control/fnaaphnopbacdnekofacnlhablgmmfki`}
   size="medium"
   client:load
 />
 
-## Features at a Glance
+
+## Set a timer for any tab
+
+Choose how many seconds to wait, then start a timer on the current tab. The countdown begins when you leave that tab, so you can keep working elsewhere. When the timer expires, the tab gets your attention with an animated favicon, a browser notification, and an optional sound.
 
 <CardGrid stagger>
-	<Card title="Shortcut Paste" icon="star">
-		Paste your 2FA codes using a keyboard shortcut(Ctrl + Q) for quick access.
+	<Card title="Timers per tab" icon="star">
+		Set and track timers for individual tabs from the extension popup.
 	</Card>
-	<Card title="Simple Interface" icon="star">
-		Enjoy a clean and intuitive interface that makes managing your 2FA codes effortless.
+	<Card title="Choose your alert" icon="star">
+		Pick an animated favicon and one of eleven alert sounds, or turn sound off.
 	</Card>
-	<Card title="Right-Click Context Menu" icon="star">
-		Paste your 2FA codes directly from the right-click context menu for added convenience.
+	<Card title="Repeat when needed" icon="star">
+		Optionally arm the timer again when you return to an alerting tab and leave it.
 	</Card>
-	<Card title="Search" icon="star">
-		Easily find your 2FA codes with a powerful search feature that saves you time.
-	</Card>
-	<Card title="Dark Mode" icon="star">
-		Switch to dark mode for a comfortable viewing experience, especially in low-light environments.	
+	<Card title="Make it yours" icon="star">
+		Choose a default duration, set sound behavior, and use light, dark, or system theme.
 	</Card>
 </CardGrid>
+
+The timer can be set from **5 to 5,000 seconds**. The extension does not collect or transmit page content. It needs access to web pages to change and restore their favicons.

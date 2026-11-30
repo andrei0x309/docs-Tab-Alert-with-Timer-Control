@@ -1,79 +1,82 @@
-import fs from 'node:fs';
+import { writeFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
 
-const CONST = {
-    username: 'andrei0x309',
-    repo: 'clear-2fa-authenticator',
+const REPOSITORY = {
+  username: 'andrei0x309',
+  repo: 'Tab-Alert-with-Timer-Control',
+};
+
+interface GitHubFileResponse {
+  content?: unknown;
+  encoding?: unknown;
+  message?: unknown;
 }
 
-
-export const createMDHeader = (
-    {title,description,}:
-    {title: string, description: string}
-) => {
-return `---
+export const createMDHeader = ({
+  title,
+  description,
+}: {
+  title: string;
+  description: string;
+}) => `---
 title: ${title}
 description: ${description}
----\n\n`
-}
+---
 
- 
-export const base64Decode = (str: string) => {
-    return Buffer.from(str, 'base64').toString('utf-8');
-}
+`;
+
+export const base64Decode = (content: string) =>
+  Buffer.from(content, 'base64').toString('utf-8');
 
 export const getGithubFile = async ({
-    username,
-    repo,
-    path,
-    retry = 0
+  username,
+  repo,
+  path,
 }: {
-    username: string;
-    repo: string;
-    path: string;
-    retry?: number
+  username: string;
+  repo: string;
+  path: string;
 }): Promise<string> => {
-    const url = `https://api.github.com/repos/${username}/${repo}/contents/${path}`
-    const response = await fetch(url);
-    const data = await response.text();
-    const { content } = JSON.parse(data);
-    let decodedContent;
-    try {
-        decodedContent = base64Decode(content);
-    } catch {
-        if (retry < 3) {
-            await new Promise(resolve => setTimeout(resolve, 1000));
-            return getGithubFile({ username, repo, path, retry: retry + 1 });
-        } else {
-            console.error('Error decoding content from GitHub, retry limit exceeded');
-        }
-    }
+  const encodedPath = path.split('/').map(encodeURIComponent).join('/');
+  const url = `https://api.github.com/repos/${username}/${repo}/contents/${encodedPath}`;
+  const response = await fetch(url, {
+    headers: {
+      Accept: 'application/vnd.github+json',
+      'X-GitHub-Api-Version': '2022-11-28',
+      'User-Agent': 'tab-alert-docs-changelog-updater',
+    },
+  });
 
-    return decodedContent || '';
-}
+  if (!response.ok) {
+    throw new Error(
+      `Could not fetch ${path} from ${username}/${repo}: ${response.status} ${response.statusText}`,
+    );
+  }
 
-// title: FAQ
-// group: getting-started
-// description: Frequently asked questions
-// templateEngine: njk,md
-// type: docs
-// pageOrder: 3
+  const file: GitHubFileResponse = await response.json();
+  if (file.encoding !== 'base64' || typeof file.content !== 'string') {
+    throw new Error(`GitHub returned an unexpected response for ${username}/${repo}/${path}.`);
+  }
+
+  return base64Decode(file.content);
+};
 
 export const createChangeLog = async () => {
-    const header = createMDHeader({
-        title: '""',
-        description: 'Change Log for Clear 2FA Authenticator',
-    })
+  const content = await getGithubFile({
+    ...REPOSITORY,
+    path: 'Changelog.md',
+  });
 
-    const content = await getGithubFile({
-        username: CONST.username,
-        repo: CONST.repo,
-        path: 'CHANGELOG.md'
-    }) 
-
-    return `${header}\n${content}`
-}
+  return `${createMDHeader({
+    title: 'Changelog',
+    description: 'Release information for Tab Alert with Timer Control.',
+  })}${content}`;
+};
 
 export const writeChangeLog = async () => {
-    const changeLog = await createChangeLog();
-    fs.writeFileSync('./src/content/docs/changelog/index.md', changeLog, {encoding: 'utf-8', flag: 'w+'});
-}
+  const changeLog = await createChangeLog();
+  const destination = fileURLToPath(
+    new URL('../../src/content/docs/changelog/index.md', import.meta.url),
+  );
+  await writeFile(destination, changeLog, 'utf-8');
+};

@@ -1,18 +1,20 @@
-# Clear 2FA Authenticator App Documentation
+# Tab Alert with Timer Control Documentation
 
-Documentation static site for [Clear 2FA Authenticator](https://github.com/andrei0x309/clear-2fa-authenticator)
+Documentation site for the Tab Alert with Timer Control browser extension.
 
-## 🧞 Commands
+## Commands
 
-All commands are run from the root of the project, from a terminal:
+Run these commands from the project root:
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `bun install`             | Installs dependencies                            |
-| `bun dev`             | Starts local dev server at `localhost:4321`      |
-| `bun build`           | Build your production site to `./dist/`          |
-| `bun preview`         | Preview your build locally, before deploying     |
-| `bun astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `bun astro -- --help` | Get help using the Astro CLI                     |
+| Command | Action |
+| :--- | :--- |
+| `bun install` | Install dependencies |
+| `bun dev` | Start the local site at `localhost:4321` |
+| `bun build` | Build the production site in `./dist/` |
+| `bun preview` | Preview the production build locally |
+| `bun run update-changelog` | Sync release notes from the extension's GitHub repository |
+| `bun astro ...` | Run Astro CLI commands |
 
 [![Built with Starlight](https://astro.badg.es/v2/built-with-starlight/tiny.svg)](https://starlight.astro.build)
+
+Before deploying, set the canonical `site` URL in `astro.config.mjs` so Astro can generate the sitemap.

@@ -1,5 +1,5 @@
 {
-  "name": "docs-clear-2fa-authentificator",
+  "name": "docs-tab-alert-with-timer-control",
   "type": "module",
   "version": "0.0.1",
   "packageManager": "bun@1.4.3",
@@ -7,20 +7,20 @@
     "dev": "astro dev",
     "start": "astro dev",
     "build": "astro build",
-    "update-changelog": "bun run ./scripts/index.ts",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "update-changelog": "bun run scripts/index.ts"
   },
   "dependencies": {
-    "@astro-community/astro-embed-youtube": "^0.5.10",
     "@astrojs/starlight": "^0.42.6",
-    "@astrojs/svelte": "^9.1.0",
     "astro": "^7.2.10",
-    "astro-embed": "^0.14.0",
     "sharp": "^0.35.3",
     "starlight-page-actions": "^0.7.1",
     "starlight-theme-next": "^0.5.0",
-    "svelte": "^5.57.2",
-    "typescript": "^6.0.3"
+    "typescript": "^6.0.3",
+    "@astro-community/astro-embed-youtube": "^0.5.10",
+    "astro-embed": "^0.14.0",
+    "@astrojs/svelte": "^9.1.0",
+    "svelte": "^5.57.2"
   }
 }

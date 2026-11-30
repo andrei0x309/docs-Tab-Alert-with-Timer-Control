@@ -1,11 +1,10 @@
 ---
-title: ""
-description: Change Log for Clear 2FA Authenticator
+title: Changelog
+description: Release information for Tab Alert with Timer Control.
 ---
-
 
 # Changelog
 
-## Manifest Version 1.1.1
+## Version 2.0.1
 
-- intial release
+This is the version currently identified in the extension manifest. Release notes are synchronized from the extension repository during deployment.

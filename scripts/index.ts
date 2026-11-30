@@ -1,6 +1,4 @@
 import { writeChangeLog } from './utils/github';
 
-(async () => {
-    await writeChangeLog();
-    console.info('Change Log Updated');
-})();
+await writeChangeLog();
+console.info('Changelog updated.');

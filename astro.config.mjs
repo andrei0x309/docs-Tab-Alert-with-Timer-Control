@@ -3,26 +3,23 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import starlightThemeNext from 'starlight-theme-next';
 import starlightPageActions from 'starlight-page-actions'
-
-
 import svelte from '@astrojs/svelte';
-
 
 // https://astro.build/config
 export default defineConfig({
-    site: 'https://clear-2fa-authenticator.flashsoft.eu',
+    // site: 'https://tab-alert-timer.flashsoft.eu',
     integrations: [starlight({
-        title: 'Clear 2FA Authenticator',
+        title: 'Tab Alert with Timer Control',
         logo: {
-        src: './src/assets/head-icon.svg',
+        src: './src/assets/tab-alert-logo.png',
         },
-        editLink: {
-        baseUrl: 'https://github.com/andrei0x309/docs-clear-2fa-authenticator/edit/main/docs/',
-       },
         plugins: [starlightThemeNext(), starlightPageActions({
             share: true
         })],
-        social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/andrei0x309/clear-2fa-authenticator' }],
+        editLink: {
+        baseUrl: 'https://github.com/andrei0x309/docs-Tab-Alert-with-Timer-Control/edit/main/docs/',
+       },
+        social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/andrei0x309' }],
         sidebar: [
             {
                 label: 'Getting Started',
