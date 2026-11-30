@@ -2,6 +2,8 @@
 
 Documentation site for the Tab Alert with Timer Control browser extension.
 
+Extension soruce: [https://github.com/andrei0x309/Tab-Alert-with-Timer-Control](https://github.com/andrei0x309/Tab-Alert-with-Timer-Control)
+
 ## Commands
 
 Run these commands from the project root:
