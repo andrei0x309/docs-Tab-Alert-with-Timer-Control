@@ -29,6 +29,7 @@ export default defineConfig({
                 label: 'Support',
                 items: [
                     { label: 'Changelog', slug: 'changelog' },
+                    { label: 'Related projects', slug: 'related-projects' },
                 ],
             },
         ],
