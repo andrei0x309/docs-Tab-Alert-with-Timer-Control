@@ -39,6 +39,9 @@ export const getGithubFile = async ({
 }): Promise<string> => {
   const encodedPath = path.split('/').map(encodeURIComponent).join('/');
   const url = `https://api.github.com/repos/${username}/${repo}/contents/${encodedPath}`;
+
+  console.log(url)
+
   const response = await fetch(url, {
     headers: {
       Accept: 'application/vnd.github+json',
@@ -64,17 +67,20 @@ export const getGithubFile = async ({
 export const createChangeLog = async () => {
   const content = await getGithubFile({
     ...REPOSITORY,
-    path: 'Changelog.md',
-  });
+    path: 'CHANGELOG.md',
+  })
 
   return `${createMDHeader({
     title: 'Changelog',
     description: 'Release information for Tab Alert with Timer Control.',
-  })}${content}`;
+  })}${content.replace('# Changelog', '')}`;
 };
 
 export const writeChangeLog = async () => {
   const changeLog = await createChangeLog();
+
+
+
   const destination = fileURLToPath(
     new URL('../../src/content/docs/changelog/index.md', import.meta.url),
   );
