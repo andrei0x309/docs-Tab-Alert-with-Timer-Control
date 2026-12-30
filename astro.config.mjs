@@ -10,6 +10,22 @@ export default defineConfig({
     site: 'https://tab-alert-timer.flashsoft.eu',
     integrations: [starlight({
         title: 'Tab Alert with Timer Control',
+        head: [
+            {
+                tag: 'meta',
+                attrs: {
+                    property: 'og:image',
+                    content: 'https://tab-alert-timer.flashsoft.eu/images/open-graph/open-graph-banner.webp',
+                },
+            },
+            {
+                tag: 'meta',
+                attrs: {
+                    name: 'twitter:image',
+                    content: 'https://tab-alert-timer.flashsoft.eu/images/open-graph/open-graph-banner.webp',
+                },
+            },
+        ],
         logo: {
         src: './src/assets/tab-alert-logo.png',
         },
