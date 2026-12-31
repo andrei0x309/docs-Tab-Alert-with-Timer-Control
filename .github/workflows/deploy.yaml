@@ -1,18 +1,14 @@
-name: Deploy to GitHub Pages
+﻿name: Deploy to GitHub Pages
 
 on:
-  # Trigger the workflow every time you push to the `main` branch
-  # Using a different branch name? Replace `main` with your branch’s name
   push:
     branches:
       - main
       - 'dev/**'
   schedule:
     - cron: '5 2 * * *'
-  # Allows you to run this workflow manually from the Actions tab on GitHub.
   workflow_dispatch:
 
-# Allow this job to clone the repo and create a page deployment
 permissions:
   contents: write
   pages: write
@@ -33,7 +29,6 @@ jobs:
 
       - name: Update Changelog
         run: bun run update-changelog
-
       - name: Build the site
         run: bun run build
 
@@ -62,10 +57,10 @@ jobs:
           committer_email: 41898282+github-actions[bot]@users.noreply.github.com
         if: github.event_name == 'schedule'
 
-  # Deployment job
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -73,4 +68,23 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
-        if: github.ref == 'refs/heads/main'
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download and extract site artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          path: _site_archive
+
+      - name: Extract sitemap files
+        run: |
+          mkdir -p _site
+          tar -xf _site_archive/artifact.tar -C _site
+
+      - name: Submit URLs to IndexNow
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+          SITE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: python3 .github/scripts/submit_indexnow.py

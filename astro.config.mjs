@@ -10,6 +10,7 @@ export default defineConfig({
     site: 'https://tab-alert-timer.flashsoft.eu',
     integrations: [starlight({
         title: 'Tab Alert with Timer Control',
+        customCss: ['./src/styles/custom.css'],
         head: [
             {
                 tag: 'meta',
@@ -27,7 +28,7 @@ export default defineConfig({
             },
         ],
         logo: {
-        src: './src/assets/tab-alert-logo.png',
+            src: './src/assets/tab-alert-logo.webp',
         },
         plugins: [starlightThemeNext(), starlightPageActions({
             share: true

@@ -4,8 +4,9 @@ description: Set a countdown for any browser tab and get a sound, notification, 
 template: splash
 hero:
   tagline: Get a reminder when it is time to come back to a tab.
-  image:
-    file: ../../assets/tab-alert-logo.png
+  image: {
+    html: '<picture><source srcset="/images/tab-alert-logo.avif" type="image/avif"><img width="330" height="330" src="/images/tab-alert-logo.webp" alt="Tab Alert with Timer Control" style="position: relative;top: 2.5rem;" fetchpriority="high"></picture>'
+  }
   actions:
     - text: Get started
       link: /docs
